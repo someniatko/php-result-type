@@ -3,7 +3,7 @@
     "license": "MIT",
     "description": "Functional-ish generic Result type: either Success or Error",
     "require": {
-        "php": "8.2.* || 8.3.* || 8.4.* || 8.5.*"
+        "php": "8.2.* || 8.3.* || 8.4.* || 8.5.* || 8.6.*"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5 || ^12.5",
